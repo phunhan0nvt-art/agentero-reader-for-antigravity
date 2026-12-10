@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "katex": "0.19.1",
+    "markdown-it": "15.0.3",
+    "@modelcontextprotocol/ext-apps": "2.0.4",
+    "markdown-it-texmath": "1.0.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:extractor": "node build-extractor.mjs"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "@embedpdf/pdfium": "2.14.4",
+    "@embedpdf/engines": "2.14.4",
+    "@embedpdf/models": "2.14.4",
+    "pngjs": "6.0.0"
+  },
+  "type": "module"
+}
