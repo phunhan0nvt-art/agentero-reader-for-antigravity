@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "reader": {
+      "command": "uv",
+      "args": ["run", "--no-project", "--script", "${PLUGIN_ROOT}/server.py"],
+      "env": {
+        "AGENTERO_VAULT": "${AGENTERO_VAULT}",
+        "READER_DATA": "${PLUGIN_DATA}"
+      },
+      "variables": [
+        {
+          "name": "AGENTERO_VAULT",
+          "title": "Agentero 文献库路径",
+          "description": "填写你自己的本地 Agentero 文献库根目录的绝对路径。"
+        }
+      ]
+    }
+  }
+}

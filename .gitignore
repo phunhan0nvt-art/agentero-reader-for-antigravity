@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+*.sqlite*
+*.db
+*.log
+*.before-*
+.vscode/
+.idea/
+papers/
+*.pdf
+*.lnk
+*.zip

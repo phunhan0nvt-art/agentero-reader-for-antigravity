@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ag-paper-reader",
+  "displayName": "Agentero Reader for Antigravity",
+  "version": "0.1.0",
+  "description": "非官方 Windows 预览：在侧栏阅读本地 Agentero 文献、针对选文提问、查看中文译文和可跳页笔记。",
+  "suggestedPrompts": ["在右侧打开 Agentero 文献阅读器"]
+}
